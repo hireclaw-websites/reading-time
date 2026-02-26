@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadingTime - Article Reading Time Estimator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ReadingTime</h1>
+            <p class="subtitle">Estimate how long it takes to read an article</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <label for="text-input">Paste your text below</label>
+                <textarea 
+                    id="text-input" 
+                    placeholder="Paste your article or text here..."
+                    rows="12"
+                ></textarea>
+                <div class="button-group">
+                    <button id="clear-btn" class="btn-secondary">Clear</button>
+                    <button id="sample-btn" class="btn-secondary">Load Sample</button>
+                </div>
+            </section>
+
+            <section class="results-section" id="results">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">📝</span>
+                        <span class="stat-value" id="word-count">0</span>
+                        <span class="stat-label">Words</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">📄</span>
+                        <span class="stat-value" id="char-count">0</span>
+                        <span class="stat-label">Characters</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">📖</span>
+                        <span class="stat-value" id="avg-reading-time">0 min</span>
+                        <span class="stat-label">Average Read (200 wpm)</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">⚡</span>
+                        <span class="stat-value" id="fast-reading-time">0 min</span>
+                        <span class="stat-label">Fast Read (300 wpm)</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🎤</span>
+                        <span class="stat-value" id="speaking-time">0 min</span>
+                        <span class="stat-label">Speaking Time (130 wpm)</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">📊</span>
+                        <span class="stat-value" id="reading-level">-</span>
+                        <span class="stat-label">Reading Level</span>
+                    </div>
+                </div>
+
+                <div class="details-panel">
+                    <h3>Detailed Breakdown</h3>
+                    <div class="detail-row">
+                        <span class="detail-label">Sentences:</span>
+                        <span class="detail-value" id="sentence-count">0</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Paragraphs:</span>
+                        <span class="detail-value" id="paragraph-count">0</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Avg. Words/Sentence:</span>
+                        <span class="detail-value" id="avg-sentence-length">0</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Complex Words:</span>
+                        <span class="detail-value" id="complex-word-count">0</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>ReadingTime — Simple, clean reading estimates</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
